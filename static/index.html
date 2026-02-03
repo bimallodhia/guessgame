@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flower Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>🌸 Flower Guessing Game 🌸</h1>
+
+  <div id="gamebox">
+
+    <p>Level: <span id="level"></span></p>
+    <p>Range: 1 – <span id="maxNumber"></span></p>
+    <p>Guesses Left: <span id="guesses"></span></p>
+    <p>Score: <span id="score"></span></p>
+
+    <input type="number" id="guessInput" placeholder="Enter guess">
+    <button onclick="submitGuess()">Submit</button>
+
+    <h3 id="message"></h3>
+
+    <h3>Past Guesses:</h3>
+    <ul id="history"></ul>
+
+    <button onclick="restartGame()" class="restart">
+      Restart Game
+    </button>
+
+  </div>
+
+  <!-- Sounds -->
+  <audio id="wrongSound" src="pacman.mp3"></audio>
+  <audio id="correctSound" src="ohyeah.mp3"></audio>
+
+  <script src="game.js"></script>
+</body>
+</html>
